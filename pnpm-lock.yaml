@@ -67,8 +67,8 @@ importers:
         specifier: ^8.5.31
         version: 8.5.31
       rimraf:
-        specifier: ^6.0.1
-        version: 6.0.1
+        specifier: ^6.1.4
+        version: 6.1.4
       tailwindcss:
         specifier: ^3.4.19
         version: 3.4.19
@@ -214,16 +214,14 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  glob@11.1.0:
-    resolution: {integrity: sha512-zI6L5uLd6pPKzF3D0A6eW7aV49x9rZcW8IqV2g0J7bA8k3H3M5tJFL2gd8lZbEEk6pYd3bfGf7Jf0V6zJ9VdOQ==}
-    engines: {node: 20 || >=22}
+  glob@14.0.3:
+    resolution: {integrity: sha512-A1vjIwC3qpdCso45Iw127gnp7sPhqgY8lUQhDrArIs+GbmfaaVPFuoyy7WyLT9EPZCRZ7j7aLdwUhQmHWesEow==}
+
+  rimraf@6.1.4:
+    resolution: {integrity: sha512-Fk3reQDVPZUMbEm7Zwxz03BWQMW3V5buSk9aU8OckTrO8A1nQtbqvYsAantGNermwsIsXcuOBqcoJ3HuMELctw==}
     dependencies:
-      foreground-child: ^3.1.0
-      jackspeak: ^4.0.1
-      minimatch: ^10.0.0
-      minipass: ^7.1.2
-      package-json-from-dist: ^1.0.0
-      path-scurry: ^2.0.0
+      glob: ^14.0.3
+      package-json-from-dist: ^1.0.1
 
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
